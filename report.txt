@@ -1,0 +1,83 @@
+Exploring and Optimizing Bubble Sort
+
+Objective
+
+The objective of this assignment was to implement, test, optimize, and analyze the Bubble Sort algorithm. Both a basic version and an optimized version were created and evaluated using multiple test cases.
+
+Basic Bubble Sort Implementation
+
+The basic Bubble Sort algorithm repeatedly compares adjacent elements and swaps them if they are in the wrong order. This process continues until the list is fully sorted.
+
+Features:
+
+* Sorts integers in ascending order.
+* Uses nested loops to compare adjacent elements.
+* Performs all passes regardless of whether the list becomes sorted early.
+
+Optimized Bubble Sort Implementation
+
+The optimized version introduces a Boolean variable called swapped.
+
+Features:
+
+* Detects whether any swaps occur during a pass.
+* Stops early if no swaps occur.
+* Improves performance for already sorted arrays.
+
+Test Cases
+
+Normal Test Cases
+
+1. Random Array
+    * Input: [64, 34, 25, 12, 22, 11, 90]
+    * Output: [11, 12, 22, 25, 34, 64, 90]
+2. Already Sorted Array
+    * Input: [1, 2, 3, 4, 5]
+    * Output: [1, 2, 3, 4, 5]
+3. Descending Order Array
+    * Input: [5, 4, 3, 2, 1]
+    * Output: [1, 2, 3, 4, 5]
+
+Edge Test Cases
+
+4. Identical Elements
+    * Input: [7, 7, 7, 7, 7]
+    * Output: [7, 7, 7, 7, 7]
+5. Empty Array
+    * Input: []
+    * Output: []
+6. Single Element Array
+    * Input: [10]
+    * Output: [10]
+
+All six test cases passed successfully using Python’s unittest framework.
+
+Time Complexity Analysis
+
+Best Case
+
+The optimized version achieves O(n) time complexity when the array is already sorted because it detects that no swaps are needed and terminates early.
+
+Average Case
+
+The average-case time complexity is O(n²) because Bubble Sort repeatedly compares adjacent elements using nested loops.
+
+Worst Case
+
+The worst-case time complexity is O(n²), which occurs when the array is sorted in reverse order.
+
+Space Complexity
+
+Bubble Sort has O(1) space complexity because it sorts the array in place and does not require additional memory proportional to the size of the input.
+
+Stability
+
+Bubble Sort is a stable sorting algorithm because equal elements maintain their original relative order after sorting.
+
+Optimization Results
+
+The optimized Bubble Sort performed better on already sorted arrays by stopping after a single pass when no swaps were detected. This reduced unnecessary comparisons and improved efficiency in the best-case scenario.
+
+Conclusion
+
+This assignment demonstrated the implementation and analysis of both basic and optimized Bubble Sort algorithms. Testing confirmed that both versions correctly sorted arrays across a variety of normal and edge cases. The optimization improved performance for already sorted data while maintaining the correctness of the algorithm.
